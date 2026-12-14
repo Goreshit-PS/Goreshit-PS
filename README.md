@@ -5,6 +5,5 @@
 <div align="center">
 mlemlemlem
 </p>
-<div align="center">
- ‎ ‎ ‎ ‎ [strawpage](https://goreshitpuppetshow.straw.page/) .‎ [‎rentry](https://rentry.co/Showlaser) ‎ ‎ ‎ ⌒⌒　　꒱
- </p>
+ ‎ ‎ ‎ ⠀⠀⠀⠀⠀⠀‎ [strawpage](https://goreshitpuppetshow.straw.page/) .‎ [‎rentry](https://rentry.co/Showlaser) ‎ ‎ ‎ ⌒⌒　　꒱
+
