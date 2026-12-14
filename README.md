@@ -1,6 +1,7 @@
 ![](https://file.garden/aeVC5Ooibikom1rn/github_graphics)
 <div align="center">
-    WIP mlemlemle ✦ mlemlemlemle
+    shrug  ✦ Basic Dni
+    uhmmm
 </p>
 
-${\textsf{\color{#bb7392}text}}
+
