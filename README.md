@@ -1,6 +1,6 @@
 ![](https://file.garden/aeVC5Ooibikom1rn/github_graphics)
 <div align="center">
-    shrug  ✦ Basic Dni
+    Safe Server 24/7  ✦ Basic Dni
 </p>
 <div align="center">
 mlemlemlem
